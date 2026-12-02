@@ -1,0 +1,47 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "incinerator",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--",
+        "--port",
+        "5173",
+        "--strictPort",
+        "--bypass-lock"
+      ],
+      "port": 5173
+    },
+    {
+      "name": "incinerator-devnet",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--",
+        "--port",
+        "5174",
+        "--strictPort"
+      ],
+      "port": 5174,
+      "env": {
+        "VITE_SOLANA_CLUSTER": "devnet"
+      }
+    },
+    {
+      "name": "incinerator-fork",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev:fork",
+        "--",
+        "--strictPort",
+        "--bypass-lock"
+      ],
+      "port": 5176
+    }
+  ]
+}
