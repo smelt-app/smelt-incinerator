@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="public/logo.png" alt="Smelt" width="96" />
+  <img src=".github/banner.png" alt="Smelt" width="100%" />
 </p>
-
-<h1 align="center">Smelt</h1>
 
 <p align="center">
   <b>Melt your Solana wallets down to SOL.</b><br />
@@ -11,6 +9,10 @@
 
 <p align="center">
   No sign-up · No login · Keys never leave your browser · Every transaction simulated before you sign
+</p>
+
+<p align="center">
+  <a href="https://smelt.cc"><b>smelt.cc</b></a> · <a href="https://x.com/smeltdotcc">@smeltdotcc</a>
 </p>
 
 ---
